@@ -1,0 +1,50 @@
+body {
+    background-color: white;
+}
+
+#container1 {
+    flex-direction: row;
+    display: flex;
+}
+#container2 {
+    display: flex;
+}
+
+h1 {
+    color: rgb(71, 68, 68);
+    text-align: center;
+}
+
+#databox {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+    padding: 5px;
+    flex-direction: column;
+}
+
+button {
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.clase {
+    color: blue;
+}
+
+#identificador {
+    background-color: green;
+}
+
+#photofile {
+    max-width: 200px;
+    border-radius: 100px;
+    max-height: 200px;
+    align-self: center;
+}
+
+#resumen {
+    text-align: justify;
+
+}
